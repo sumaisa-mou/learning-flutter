@@ -1,0 +1,15 @@
+{
+  "name": "learning-flutter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "বাংলায় Flutter শেখার ও প্র্যাকটিসের অ্যাপ (RoomAnchor প্রজেক্ট অনুযায়ী)",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "verify": "node scripts/verify.mjs",
+    "verify:dart": "node scripts/verify-dart.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
